@@ -1,0 +1,71 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #f0f0f0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+}
+
+.app { max-width: 760px; margin: 0 auto; padding: 18px; }
+
+h1 { text-align: center; font-size: 28px; margin: 0 0 4px; }
+.subtitle { text-align: center; margin: 0 0 16px; font-size: 14px; }
+h2 { font-size: 14px; margin: 0 0 8px; color: #444; }
+
+.panel {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+.panel p { margin: 0 0 4px; }
+.strong { font-weight: bold; font-size: 16px; }
+
+.places { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.place {
+  border: 2px ridge #aaa;
+  padding: 18px 6px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 14px;
+  line-height: 1.6;
+  background: #d9f2d9;
+  color: #174d17;
+  transition: background .2s;
+}
+.place.occupied { background: #f4cccc; color: #7f0000; }
+
+.gate { padding: 12px; text-align: center; font-weight: bold; font-size: 18px; border-radius: 4px; }
+.gate.closed { background: #f4cccc; color: #7f0000; }
+.gate.open { background: #d9ead3; color: #274e13; }
+
+.controls { display: flex; gap: 10px; margin-bottom: 12px; }
+.controls button {
+  flex: 1;
+  padding: 12px 6px;
+  font-size: 15px;
+  cursor: pointer;
+  border: 1px solid #999;
+  border-radius: 4px;
+  background: #e8e8e8;
+}
+.controls button:hover { background: #dcdcdc; }
+.controls button:focus-visible { outline: 3px solid #4a90d9; }
+
+.log {
+  height: 150px;
+  overflow-y: auto;
+  background: #fafafa;
+  border: 1px solid #ddd;
+  padding: 8px;
+  font-family: Consolas, monospace;
+  font-size: 13px;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 560px) {
+  .places { grid-template-columns: repeat(2, 1fr); }
+  .controls { flex-direction: column; }
+}

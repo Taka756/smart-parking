@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Имитационная модель умной парковки</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Умная парковка</h1>
+    <p class="subtitle">Учебная имитационная модель: 6 парковочных мест</p>
+
+    <section class="panel">
+      <h2>Состояние системы</h2>
+      <p id="summary" class="strong"></p>
+      <p id="barrier-text"></p>
+    </section>
+
+    <section class="panel">
+      <h2>Парковка (виртуальные датчики занятости)</h2>
+      <div id="places" class="places"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Въезд и исполнительное устройство</h2>
+      <div id="gate" class="gate closed">ШЛАГБАУМ ЗАКРЫТ</div>
+    </section>
+
+    <div class="controls">
+      <button id="btn-arrive">Заезд автомобиля</button>
+      <button id="btn-leave">Выезд автомобиля</button>
+      <button id="btn-reset">Сбросить модель</button>
+    </div>
+
+    <section class="panel">
+      <h2>Статистика эксперимента</h2>
+      <p id="stats"></p>
+    </section>
+
+    <section class="panel">
+      <h2>Журнал событий контроллера</h2>
+      <div id="log" class="log" aria-live="polite"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
